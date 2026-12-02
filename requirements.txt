@@ -1,2 +1,2 @@
-pypdf
-pathlib
+pypdf>=7.0
+pandas>=3.0

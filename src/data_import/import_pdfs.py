@@ -1,12 +1,12 @@
-from pypdf import PdfReader
 from pathlib import Path
 import os
 import json
 
-PDF_FOLDER = Path("pdfs")
-DATA_FOLDER = Path("data")
+from pypdf import PdfReader
 
-CSV_FILE = os.path.join(DATA_FOLDER, "shopping_data.csv")
+DATA_FOLDER = Path("data")
+PDF_FOLDER = Path("pdfs")
+
 PROCESSED_FILE = os.path.join(DATA_FOLDER, "processed.json")
 
 def read_new_pdfs():
