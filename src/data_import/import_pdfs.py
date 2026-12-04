@@ -24,13 +24,13 @@ def read_new_pdfs():
 
         if file_name in processed:
             continue
-
-        ebon_string = file_name[:4]
+        ebon_string = file_name[10:]
+        ebon_string += "\n"
         ebon_string += pdf_to_string(file.name)
         ebons.append(ebon_string)
 
         processed[file_name] = True
-        save_processed(processed)
+        #save_processed(processed) # TODO uncomment
 
     return ebons
 
