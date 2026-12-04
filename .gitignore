@@ -1,6 +1,9 @@
 # Data
 data/*
+!data/.gitkeep
+
 pdfs/*
+!pdfs/.gitkeep
 
 # Logs
 *.log
