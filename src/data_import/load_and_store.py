@@ -26,7 +26,7 @@ def load_item_data():
         ])
         return items
 
-def save_item_date(item_data):
+def save_item_data(item_data):
     item_data.to_csv(ITEM_CSV_FILE)
 
 def load_receipt_data():
@@ -44,5 +44,5 @@ def load_receipt_data():
         ])
         return receipts
 
-def save_receipt_date(receipts_data):
+def save_receipt_data(receipts_data):
     receipts_data.to_csv(RECEIPT_CSV_FILE)
